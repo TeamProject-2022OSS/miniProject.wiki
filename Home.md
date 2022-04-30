@@ -20,7 +20,7 @@
 >22/4/29
 >> github 사용 문법 정리
 
-### [3.협업 컨벤션]<>{: target="_blank"}
+### [3.협업 컨벤션]<https://github.com/TeamProject-2022OSS/miniProject/wiki#_%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80/3.협업_컨벤션>{: target="_blank"}
 ---
 ## GIT HUB Convention
 - 서로 존칭을 이용합니다.
