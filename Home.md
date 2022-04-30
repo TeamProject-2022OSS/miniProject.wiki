@@ -11,9 +11,8 @@
 
 ### 2. 협업
 - [개발일지](#_개발일지)
-- [협업 컨벤션](#_협업_컨벤션)
 
----
+
 
 >22/4/29 프로젝트 시작
 >> 프로젝트 역할 분담
@@ -21,7 +20,8 @@
 >22/4/29
 >> github 사용 문법 정리
 
----
+- [협업 컨벤션](<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>)
+
 ## GIT HUB Convention
 - 서로 존칭을 이용합니다.
 ## GIT 커밋메시지
