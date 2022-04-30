@@ -20,14 +20,13 @@
 >22/4/29
 >> github 사용 문법 정리
 
-- [협업 컨벤션](<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>)
-
+### [3.협업 컨벤션]<>{: target="_blank"}
+---
 ## GIT HUB Convention
 - 서로 존칭을 이용합니다.
 ## GIT 커밋메시지
 - 커밋 메시지는 영어로 합니다
-- 프로젝트 참여자
-
+---
 
 ### 4. 회고
 
