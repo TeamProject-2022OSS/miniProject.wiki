@@ -1,5 +1,5 @@
 
-![premium-icon-dessert-2353761](https://user-images.githubusercontent.com/98035984/166171870-5ae6dd73-ef91-431c-a410-36a282891e98.png)
+![premium-icon-dessert-2353761](https://user-images.githubusercontent.com/98035984/166171870-5ae6dd73-ef91-431c-a410-36a282891e98.png width ="500" height = "400")
 
 
 ### <center> 무더운 하루, 잠시 쉬었다 가세요. 
