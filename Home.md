@@ -1,3 +1,4 @@
+#### 2022_01 OSS MiniProject
 
 <p align="center"><img src="https://user-images.githubusercontent.com/98035984/166171870-5ae6dd73-ef91-431c-a410-36a282891e98.png" height="300px" width="300px"></p>
 
@@ -5,8 +6,6 @@
 ### <center> 간단한 사용법으로 빠르게 주문을 해보세요
  
 오늘의 추천메뉴가 궁금하지 않나요? </center>  
-
-#### 2022_01 OSS MiniProject
 
 ## 목차
 
