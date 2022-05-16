@@ -78,6 +78,7 @@
 ## 🔎 이전의 주문내역 저장 함수 [save & load] 🔎
 
 <img width="373" alt="스크린샷 2022-05-14 오후 2 57 06" src="https://user-images.githubusercontent.com/98035984/168412881-bfd57730-ec00-4e7d-8633-32a7ce1d6131.png">
+
  - 메뉴를 입력하고 5번을 누를 경우 이전의 주문내역이 저장됨
 
 <img width="535" alt="스크린샷 2022-05-14 오후 2 57 33" src="https://user-images.githubusercontent.com/98035984/168412895-46b57d25-e58a-4cf2-aa01-9385f1529319.png">
