@@ -7,7 +7,7 @@
 
 <br/>
 
-## 💡 오늘의 추천 메뉴 [Product todayMenu (Product *rp)] 💡
+## 💡 오늘의 추천 메뉴 함수 [Product todayMenu (Product *rp)] 💡
 
 <img width="425" alt="스크린샷 2022-05-12 오후 7 23 18" src="https://user-images.githubusercontent.com/98035984/168049829-613022ef-c08a-4cce-afbb-bc2e8e795ee9.png">
 
