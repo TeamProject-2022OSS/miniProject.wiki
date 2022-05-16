@@ -4,6 +4,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/98035984/168480151-865e36e0-4aa8-4e0b-99da-12cf4221ca64.png" height="300px" width="300px"></p>
 
 <br/>
+
 <br/>
 
 ## 💡 오늘의 추천 메뉴 [Product todayMenu (Product *rp)] 💡
@@ -12,6 +13,8 @@
 
  - 랜덤으로 오늘의 메뉴를 추천해주는 함수
  - 망설이지 말고 간편하게 사용하세요 ;)
+
+<br/>
 
 ## 🍩 제품을 추가하는 함수 [int ceateProduct(Product *p)] 🍩
 
@@ -22,12 +25,16 @@
  - 번호 입력하여 음료/디저트 구분 
  - 메뉴 이름과 설탕 추가여부, 가격 입력
 
+<br/>
+
 ## 💰 주문리스트 출력함수 [void readProduct(Product *p)] 💰
 
 <img width="503" alt="스크린샷 2022-05-12 오후 7 11 35" src="https://user-images.githubusercontent.com/98035984/168047665-24600cf1-ec99-4ed5-bcef-4d832490a048.png">
 
  - 메뉴 출력함수
  - 사용자가 입력한 주문내역을 읽어오는 함수
+
+<br/>
 
 ## 💰 제품을 수정하는 함수 [int updateProduct(Product *p)] 💰
 
@@ -36,6 +43,12 @@
  - 주문내역 수정 할수 있는 함수 입니다! 
  - 음료/디저트 구분/이름/시럽추가 여부/가격 수정을 통해 주문내역이 수정 가능합니다
 
+<img width="312" alt="스크린샷 2022-05-16 오전 11 05 25" src="https://user-images.githubusercontent.com/98035984/168507915-0822f83b-e6b6-4613-8cda-23dc08a8edbc.png">
+
+ - 주문 수정 결과
+
+<br/>
+
 ## 💰 제품을 삭제하는 함수 [int deleteProduct(Product *p)]💰
 
 <img width="371" alt="스크린샷 2022-05-12 오후 7 31 16" src="https://user-images.githubusercontent.com/98035984/168051295-980d7dc1-01f9-426a-a3ca-6e10b748c2de.png">
@@ -43,6 +56,8 @@
 <img width="422" alt="스크린샷 2022-05-12 오후 7 31 30" src="https://user-images.githubusercontent.com/98035984/168051342-0b1fa234-3273-4dc3-87f6-41a36b5cd8d0.png">
 
  - 주문내역을 삭제 할 수 있는 함수 입니다.
+
+<br/>
 
 # 🥑 상품 검색 함수 🥑
 
@@ -56,6 +71,8 @@
 
  - 만약에 검색한 상품이 없을 경우 데이터 없음 메시지 출력
 
+<br/>
+
 ## 🔎 가격으로 이름 검색하는 함수 [void searchProductPrice(Product *p, int count)] 🔎
 
 <img width="418" alt="스크린샷 2022-05-12 오후 7 25 54" src="https://user-images.githubusercontent.com/98035984/168050290-5ebd71ae-0652-49ee-8579-2f7bb93e4ad2.png">
@@ -66,6 +83,8 @@
 
  - 만약에 검색한 상품이 없을 경우 데이터 없음 메시지 출력
 
+<br/>
+
 ## 🔎 시럽추가 리스트 출력 함수 [void searchProductSugar(Product *p, int count)] 🔎
 <img width="366" alt="스크린샷 2022-05-12 오후 7 27 10" src="https://user-images.githubusercontent.com/98035984/168050547-fa534aaf-5e14-484a-b7d9-6fec9c4fb240.png">
 
@@ -74,6 +93,8 @@
 <img width="324" alt="스크린샷 2022-05-12 오후 7 26 38" src="https://user-images.githubusercontent.com/98035984/168050445-175c4d34-5709-4042-a528-2480c5448abf.png">
 
  - 만약에 검색한 상품이 없을 경우 데이터 없음 메시지 출력
+
+<br/>
 
 ## 🔎 이전의 주문내역 저장 함수 [save & load] 🔎
 
